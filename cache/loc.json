@@ -20,9 +20,9 @@
     "oid": "7ea2e724984d8e47d7781e3746f2f5aa62c50296"
   },
   "blowdryers/blowdryers": {
-    "added": 3465,
-    "deleted": 1373,
-    "oid": "eb66cc9c96590d63ff329f313e2f42f558e549c9"
+    "added": 3490,
+    "deleted": 1394,
+    "oid": "dbb881202375660bad445e1b8e3bd6b099219bc0"
   },
   "blowdryers/corgi": {
     "added": 164622,
@@ -33,5 +33,10 @@
     "added": 27,
     "deleted": 2,
     "oid": "8969e4f11a9c80e92be8af3e35a3811542ab2e79"
+  },
+  "blowdryers/seal-image-bot": {
+    "added": 58,
+    "deleted": 32,
+    "oid": "463994a2b334baa3c3f4fe9ec4f4f937f11234d3"
   }
 }
